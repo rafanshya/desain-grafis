@@ -4,9 +4,19 @@ Panduan berbahasa Indonesia untuk merancang poster, feed Instagram, carousel, ba
 
 **[Buka instruksi siap salin](https://raw.githubusercontent.com/rafanshya/desain-grafis/main/SKILL.md)** · **[Unduh ZIP](https://github.com/rafanshya/desain-grafis/archive/refs/heads/main.zip)**
 
+## Pilih gaya dulu
+
+Mulai dengan permintaan singkat seperti “Buat poster anime”. Asisten akan menawarkan tiga arah visual dan menunggu pilihanmu. Contohnya seperti ini.
+
+1. **Manga editorial** — potret besar, tiga panel cerita, dan judul tebal geometris untuk kesan dramatis.
+2. **Sinema pesisir** — tokoh kecil di tengah lanskap luas, garis horizon panjang, dan huruf tipis berjarak untuk suasana tenang.
+3. **Kolase aksi** — pose dinamis, potongan diagonal, dan judul miring yang mengikuti gerakan.
+
+Pilih satu nomor, gabungkan beberapa ide, atau minta alternatif. Setelah itu, kirim gambar tokoh dan ceritakan temanya. Boleh dalam dua pesan terpisah. Untuk desain tanpa tokoh, asisten akan meminta bahan yang sesuai. Jika kamu sudah punya pilihan dan bahan lengkap, kirim sekaligus.
+
 ## Gambar referensi otomatis
 
-Cukup tulis brief seperti biasa. Skill mengarahkan asisten untuk memilih dan memeriksa gambar yang relevan, lalu melampirkannya langsung ke generator sejak versi pertama. Kamu bisa menyertakan gambar sendiri, membatasi pilihan sumber, atau meminta desain tanpa referensi.
+Setelah gaya dan bahan siap, asisten memilih dan memeriksa gambar yang relevan, lalu melampirkannya langsung ke generator sejak versi pertama. Gambar tokohmu menjadi acuan identitas. Gambar tambahan membantu menentukan gaya visual. Kamu bisa membatasi pilihan sumber atau meminta desain tanpa referensi.
 
 Misalnya, saat memperbarui poster, versi lama bisa menjadi acuan tokoh, satu contoh untuk bentuk huruf, dan contoh lain untuk susunan panel. Asisten menyesuaikan ketebalan dan jarak huruf, proporsi bidang, garis dan bingkai dengan isi desain. Setiap brief bisa menghasilkan gaya berbeda.
 
@@ -32,7 +42,7 @@ Ada 53 pin Pinterest unik dalam 14 tema, 15 proyek Behance dari 11 negara, serta
 
 > Ikuti panduan Desain Grafis. Buat poster es kopi susu aren untuk feed Instagram 4:5. Judulnya “Jeda Dulu.” dan ajakannya “Yuk, ngopi!”. Tampilkan gelas berembun dengan cahaya sore, tipografi retro, warna krem dan cokelat, serta aksen jingga. Jangan tambahkan harga atau diskon.
 
-3. Untuk mencoba format lain, lanjutkan di percakapan yang sama.
+3. Pilih arah visual yang ditawarkan. Setelah desain jadi, coba format lain di percakapan yang sama.
 
 > Adaptasi poster tadi menjadi banner 1920 × 600 px. Pindahkan gelas ke kanan dan susun tulisan di kiri. Pertahankan warna dan teks asli.
 

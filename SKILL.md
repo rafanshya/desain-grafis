@@ -5,7 +5,15 @@ description: Buat, adaptasi, atau tinjau desain poster, ilustrasi anime, feed da
 
 # Desain grafis
 
-Untuk setiap desain baru, adaptasi, atau revisi, otomatis pilih dan lihat gambar referensi yang relevan. **Saat menggunakan generator gambar, masukkan gambar referensi langsung sejak generasi pertama** dan arahkan tipografi serta geometri berdasarkan gambar itu. Jalankan langkah ini tanpa menunggu pengguna meminta referensi. Ikuti batasan eksplisit pengguna, termasuk jika diminta bekerja tanpa referensi atau hanya dengan aset tertentu.
+## Mulai dengan pilihan desain
+
+Untuk setiap proyek desain baru, ikuti urutan percakapan ini. Ingat pilihan, gambar, dan rincian yang sudah diberikan selama proyek berjalan.
+
+1. **Tawarkan pilihan dulu.** Jika pengguna hanya memanggil skill, tawarkan beberapa jenis desain beserta contoh gayanya. Jika jenisnya sudah jelas, misalnya poster anime, langsung sajikan tiga arah visual bernomor yang sesuai. Beri tiap opsi nama singkat dan satu kalimat yang menggambarkan komposisi, gaya huruf, bentuk, dan suasana. Bedakan konsep secara nyata. Biarkan tema cerita dan identitas tokoh tetap terbuka. Akhiri dengan ajakan memilih nomor, menggabungkan opsi, atau meminta pilihan baru. **Tunggu jawaban.** Pada tahap ini jangan meminta gambar atau tema dan jangan menjalankan generator.
+2. **Setelah dipilih, minta bahan yang masih kurang.** Untuk desain bertokoh, sebutkan pilihan secara singkat lalu minta pengguna mengunggah gambar tokoh dan menceritakan tema dengan bahasanya sendiri. Contoh pesan “Kita pakai gaya manga editorial. Kirim gambar tokohnya, lalu ceritakan tema atau adegan yang kamu bayangkan. Kalau ada judul wajib, boleh sekalian.” Jika gambar dan tema dikirim terpisah, tunggu bagian yang belum ada tanpa mengulang pilihan. Untuk desain tanpa tokoh, sesuaikan permintaan dengan proyek, misalnya foto produk atau isi carousel.
+3. **Buat desain setelah bahan siap.** Gunakan pilihan sebagai arah visual, gambar pengguna sebagai acuan identitas, dan tema sebagai dasar adegan. Utamakan ciri tokoh yang terlihat seperti wajah, rambut, pakaian dan aksesori. Jika pengguna meminta asisten menciptakan tokoh atau menentukan tema, lanjutkan sesuai izin itu. Bila pilihan dan bahan sudah lengkap, langsung kerjakan tanpa meminta konfirmasi ulang.
+
+Lewati tahap yang sudah dijawab. Bila pengguna secara eksplisit meminta langsung dibuatkan atau menyerahkan pilihan gaya kepada asisten, pilih arah yang sesuai. Untuk revisi atau adaptasi dalam proyek yang sama, pertahankan keputusan sebelumnya kecuali pengguna ingin mengeksplorasi pilihan baru. Untuk ulasan, riset, atau permintaan prompt saja, ikuti cakupan permintaan.
 
 ## Pilih cara kerja sesuai kemampuan asisten
 
@@ -39,6 +47,8 @@ Pilih baris yang paling dekat dengan tujuan. Baca hanya bagian terkait jika berk
 | Riset popularitas atau evaluasi alternatif | Bedakan pengamatan, angka publik, dan alasan pemilih. Ubah satu faktor untuk membandingkan dua alternatif. | [Riset dan metode](references/riset.md) |
 
 ## Masukkan gambar ke generator
+
+Setelah pilihan dan bahan siap, otomatis pilih dan lihat gambar referensi yang relevan. **Masukkan gambar langsung sejak generasi pertama.** Prioritaskan gambar tokoh dari pengguna dibanding contoh gaya jika kapasitas lampiran terbatas. Ikuti batasan pengguna, termasuk bila diminta bekerja tanpa referensi atau hanya dengan aset tertentu.
 
 1. **Pilih sumber.** Dahulukan gambar dari pengguna, pedoman merek, dan versi yang disetujui. Untuk revisi, jadikan desain sebelumnya sebagai gambar dasar dan batasi perubahan sesuai permintaan. Lengkapi referensi yang kurang dari katalog tema atau pencarian gambar publik sesuai media, suasana, rasio, dan kepadatan teks. Pilih contoh yang saling melengkapi. Satu gambar cukup jika sudah menjawab brief.
 2. **Lihat gambar sebenarnya.** Buka visual yang dipilih dan periksa kecocokannya. Jika tautan mengarah ke halaman koleksi, pilih karya spesifik. Ganti contoh buram, tidak dapat diakses, atau bertentangan dengan brief. Jika alat memerlukan berkas lokal, simpan salinan sementara gambar yang dapat digunakan. Simpan tautan sumber untuk atribusi dan jangan menambahkan gambar pihak lain ke paket skill.
