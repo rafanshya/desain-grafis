@@ -5,13 +5,15 @@ description: Buat, adaptasi, atau tinjau desain poster, ilustrasi anime, feed da
 
 # Desain grafis
 
+Untuk setiap desain baru, adaptasi, atau revisi, otomatis pilih dan lihat gambar referensi yang relevan. **Saat menggunakan generator gambar, masukkan gambar referensi langsung sejak generasi pertama** dan arahkan tipografi serta geometri berdasarkan gambar itu. Jalankan langkah ini tanpa menunggu pengguna meminta referensi. Ikuti batasan eksplisit pengguna, termasuk jika diminta bekerja tanpa referensi atau hanya dengan aset tertentu.
+
 ## Pilih cara kerja sesuai kemampuan asisten
 
 Ikuti format yang diminta pengguna. Gunakan alat yang tersedia tanpa mengandalkan aplikasi, perintah khusus, atau akun tertentu. Jika pengguna hanya meminta konsep atau prompt, berikan langsung dalam format itu.
 
 Untuk antarmuka, tentukan tugas pengguna dan alur sebelum merancang tampilan. Jika diminta membuat situs atau prototipe yang berfungsi, implementasikan interaksinya dengan alat dan sistem desain proyek. Untuk permintaan konsep, berikan rancangan layar sesuai cakupan. Dalam mode teks, jelaskan urutan konten, perilaku pada layar sempit, tindakan, dan keadaan yang dibutuhkan. Gunakan opsi berikut untuk materi grafis atau aset pendukung.
 
-- **Bisa membuat gambar atau mengatur tata letak** — hasilkan desain yang bisa dilihat. Jika generator sering salah mengeja, buat visual dengan ruang kosong untuk teks lalu susun tulisan secara terpisah bila memungkinkan.
+- **Bisa membuat gambar atau mengatur tata letak** — gunakan alur referensi di bawah sebelum berkarya. Jika generator sering salah mengeja, buat visual dengan ruang kosong untuk teks lalu susun tulisan secara terpisah bila memungkinkan.
 - **Bisa menulis kode visual** — bila sesuai dengan brief, buat SVG mandiri dengan ukuran dan viewBox yang sama rasionya, teks yang bisa diedit, serta bentuk vektor tanpa tautan aset yang hilang. Jika tidak dapat merender, berikan kode lengkap dan tandai bahwa tampilannya belum diperiksa.
 - **Hanya bisa menjawab lewat teks** — berikan naskah final per elemen, ukuran kanvas, posisi dan skala elemen, warna HEX, serta arahan tipografi. Sertakan satu prompt visual siap salin yang menyebut subjek, komposisi, cahaya, rasio, dan ruang untuk teks. Pisahkan tulisan yang perlu ditambahkan di editor agar tidak muncul dua kali.
 
@@ -25,7 +27,7 @@ Tanyakan hanya hal yang mengubah hasil secara mendasar, misalnya ukuran fisik sp
 
 ## Pilih referensi berdasarkan tugas
 
-Pilih baris yang paling dekat dengan tujuan. Baca hanya bagian terkait jika berkas pendamping tersedia. Jika panduan ini ditempel sendiri, gunakan kolom keputusan tanpa perlu membuka tautan. Untuk brief lintas tema seperti website anime, tentukan fungsi antarmuka lebih dulu, lalu tambahkan bahasa ilustrasi.
+Pilih baris yang paling dekat dengan tujuan. Baca hanya bagian terkait jika berkas pendamping tersedia. Jika panduan ini ditempel sendiri, gunakan kolom keputusan untuk mencari gambar yang sesuai. Untuk brief lintas tema seperti website anime, tentukan fungsi antarmuka lebih dulu, lalu tambahkan bahasa ilustrasi.
 
 | Kebutuhan | Keputusan awal | Panduan |
 | --- | --- | --- |
@@ -36,12 +38,25 @@ Pilih baris yang paling dekat dengan tujuan. Baca hanya bagian terkait jika berk
 | Inspirasi lintas negara atau identitas kampanye | Pelajari keputusan dari proyek yang relevan dengan masalah desain. Hindari menyamaratakan gaya berdasarkan negara. | [Studi internasional](references/internasional.md) |
 | Riset popularitas atau evaluasi alternatif | Bedakan pengamatan, angka publik, dan alasan pemilih. Ubah satu faktor untuk membandingkan dua alternatif. | [Riset dan metode](references/riset.md) |
 
-Gunakan referensi sebagai bahan keputusan. Pilih teknik yang menjawab brief dan tetapkan apa yang harus tetap jelas saat teknik itu diterapkan. Jika gaya yang dipilih bertentangan dengan tugas, pindahkan eksperimen ke ilustrasi atau latar. Jangan menyalin komposisi lengkap, identitas atau aset contoh. Hindari janji viral, peningkatan konversi, atau klaim pengujian tanpa bukti.
+## Masukkan gambar ke generator
+
+1. **Pilih sumber.** Dahulukan gambar dari pengguna, pedoman merek, dan versi yang disetujui. Untuk revisi, jadikan desain sebelumnya sebagai gambar dasar dan batasi perubahan sesuai permintaan. Lengkapi referensi yang kurang dari katalog tema atau pencarian gambar publik sesuai media, suasana, rasio, dan kepadatan teks. Pilih contoh yang saling melengkapi. Satu gambar cukup jika sudah menjawab brief.
+2. **Lihat gambar sebenarnya.** Buka visual yang dipilih dan periksa kecocokannya. Jika tautan mengarah ke halaman koleksi, pilih karya spesifik. Ganti contoh buram, tidak dapat diakses, atau bertentangan dengan brief. Jika alat memerlukan berkas lokal, simpan salinan sementara gambar yang dapat digunakan. Simpan tautan sumber untuk atribusi dan jangan menambahkan gambar pihak lain ke paket skill.
+3. **Pisahkan peran.** Tentukan apa yang harus dipertahankan dari gambar dasar dan apa yang diambil dari tiap contoh gaya. Nyatakan keputusan huruf dan bentuk di bawah secara konkret dalam prompt. Pertahankan identitas pengguna dan buat komposisi orisinal. Jangan membawa teks, karakter, logo, atau tanda tangan dari contoh gaya ke hasil.
+4. **Lampirkan dan cocokkan.** Gunakan masukan gambar yang didukung alat, seperti lampiran, ID gambar, atau daftar jalur berkas. Cocokkan urutan masukan dengan penomoran gambar dalam prompt. URL halaman pin, judul karya, dan deskripsi di dalam prompt saja tidak mengirim gambar. Jika perlu gunakan mode edit atau referensi yang menerima gambar. Saat hanya satu gambar diterima, prioritaskan gambar yang harus diedit atau referensi utama. Jelaskan pengaruh contoh lain lewat teks.
+5. **Jaga konsistensi.** Untuk seri dan revisi lanjutan, gunakan kembali gambar acuan yang relevan dan hasil yang disetujui. Jika masukan ditolak, perbaiki format atau pilih gambar lain yang sesuai. Bila gambar wajib dari pengguna tidak terbaca, minta unggahan ulang sebelum mengerjakan bagian yang bergantung padanya.
+
+Jika tidak ada sumber yang bisa diakses atau alat hanya menerima teks, lanjutkan sebatas kemampuan alat. Sampaikan keterbatasannya dan bedakan gambar yang benar-benar dilampirkan dari yang hanya dipelajari. Untuk tata letak, SVG, atau UI yang dibuat langsung dengan kode, terapkan pengamatan pada komponen dan gaya. Gunakan masukan gambar langsung untuk aset yang dibuat lewat generator.
+
+## Sesuaikan tipografi dan geometri
+
+- **Huruf.** Bandingkan bentuk huruf, ketebalan, lebar, kemiringan, kapitalisasi, jarak huruf, dan jarak baris. Tentukan perbedaan judul, subjudul, dan isi memakai teks asli brief. Sesuaikan pemenggalan judul panjang sebelum mengecilkan huruf. Utamakan font merek. Bila font persis diwajibkan, gunakan berkas font yang tersedia di lapisan teks yang bisa diedit. Jangan mengklaim nama font dari kemiripan visual saja.
+- **Bentuk.** Cari sumbu, batas kolom, ruang kosong, sudut, lengkung, ketebalan garis, dan pola berulang yang mengatur urutan baca. Hubungkan bentuk dengan huruf atau subjek. Misalnya, sejajarkan tepi panel dengan lebar judul atau ulangi lengkung kemasan pada bingkai foto. Buang bentuk yang mengganggu keterbacaan. Tata ulang geometri untuk setiap rasio.
+- **Contoh arahan untuk revisi poster.** “Gambar 1 menjaga tokoh dan isi cerita. Gambar 2 mengarahkan judul tegak rapat dan tiga panel mendatar. Gambar 3 memberi contoh kontras potret terhadap bidang vertikal. Gambar 4 mengarahkan subjudul berjarak lebar dan bingkai tipis. Sejajarkan panel dengan judul dan jaga wajah tetap utuh.” Gunakan hanya peran yang benar-benar ada dalam lampiran. Pilih gaya baru sesuai brief berikutnya.
 
 ## Bangun komposisi
 
 - Tentukan urutan baca sesuai tujuan. Untuk promosi harga, utamakan nilai penawaran dan dekatkan syaratnya. Untuk acara, jadikan nama acara dan waktu mudah ditemukan dalam satu pandangan.
-- Jika ada referensi, identifikasi ciri yang relevan seperti skala huruf, potongan foto, warna dominan, dan kepadatan. Terjemahkan ciri itu ke komposisi yang sesuai dengan isi baru. Dahulukan pedoman merek yang diberikan.
 - Pilih satu fokus visual. Rencanakan ruang teks sebelum membuat atau memotong gambar. Jika latar terlalu ramai, pindahkan teks ke area tenang atau ubah potongan gambar sebelum menambahkan efek.
 - Gunakan aset asli untuk logo, kemasan, dan QR. Pertahankan proporsinya. Untuk teks presisi atau revisi berkala, susun teks sebagai lapisan terpisah bila alat mendukung. Jika diminta beberapa konsep, bedakan ide visual dan urutan baca, bukan sekadar warna.
 
@@ -57,6 +72,8 @@ Gunakan referensi sebagai bahan keputusan. Pilih teknik yang menjawab brief dan 
 Untuk adaptasi lintas ukuran, pertahankan identitas kampanye dan susun ulang elemen per rasio. Contohnya, foto produk di bawah judul pada feed dapat berpindah ke kanan pada banner lebar. Hindari meregangkan seluruh desain atau mengecilkan syarat promo sampai sulit dibaca.
 
 ## Periksa dan serahkan
+
+Bandingkan hasil dengan gambar acuan sesuai perannya. Periksa bentuk dan spasi huruf, keselarasan tepi, proporsi bidang, serta detail yang harus tetap sama. Jika ada penyimpangan, koreksi bagian itu sambil mempertahankan elemen yang sudah tepat. Jika membahas sumber, sebutkan peran gambar secara akurat dan sertakan tautan publik yang relevan. Hindari janji viral atau klaim pengujian tanpa bukti.
 
 Periksa hasil dengan pertanyaan yang sesuai tugas. Pada poster, bisakah orang menyebut acara dan waktunya? Pada feed, apakah satu unggahan tetap terbaca saat dipisahkan? Pada kemasan, apakah dua varian bisa dibedakan tanpa warna? Bila rincian penting hilang, ubah hierarki atau posisi sebelum menambahkan efek.
 

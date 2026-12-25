@@ -4,6 +4,14 @@ Panduan berbahasa Indonesia untuk merancang poster, feed Instagram, carousel, ba
 
 **[Buka instruksi siap salin](https://raw.githubusercontent.com/rafanshya/desain-grafis/main/SKILL.md)** · **[Unduh ZIP](https://github.com/rafanshya/desain-grafis/archive/refs/heads/main.zip)**
 
+## Gambar referensi otomatis
+
+Cukup tulis brief seperti biasa. Skill mengarahkan asisten untuk memilih dan memeriksa gambar yang relevan, lalu melampirkannya langsung ke generator sejak versi pertama. Kamu bisa menyertakan gambar sendiri, membatasi pilihan sumber, atau meminta desain tanpa referensi.
+
+Misalnya, saat memperbarui poster, versi lama bisa menjadi acuan tokoh, satu contoh untuk bentuk huruf, dan contoh lain untuk susunan panel. Asisten menyesuaikan ketebalan dan jarak huruf, proporsi bidang, garis dan bingkai dengan isi desain. Setiap brief bisa menghasilkan gaya berbeda.
+
+Pencarian otomatis memerlukan akses ke sumber gambar. Pengiriman langsung memerlukan generator yang menerima gambar. Jika aplikasi hanya menerima teks, asisten akan menjelaskan keterbatasannya dan memberikan arahan visual. Untuk font yang harus sama persis, sertakan berkas font agar teks dapat disusun terpisah di alat yang mendukungnya.
+
 ## Perpustakaan desain
 
 Ada 53 pin Pinterest unik dalam 14 tema, 15 proyek Behance dari 11 negara, serta 5 contoh pilihan publik. Setiap bagian menghubungkan pengamatan dengan keputusan desain dan cara menguji hasilnya. Tautan mengarah ke sumber. Gambar pihak lain tidak disertakan.
