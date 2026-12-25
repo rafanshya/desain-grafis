@@ -12,11 +12,17 @@ Mulai dengan permintaan singkat seperti “Buat poster anime”. Asisten akan me
 2. **Sinema pesisir** — tokoh kecil di tengah lanskap luas, garis horizon panjang, dan huruf tipis berjarak untuk suasana tenang.
 3. **Kolase aksi** — pose dinamis, potongan diagonal, dan judul miring yang mengikuti gerakan.
 
-Pilih satu nomor, gabungkan beberapa ide, atau minta alternatif. Setelah itu, kirim gambar tokoh dan ceritakan temanya. Boleh dalam dua pesan terpisah. Untuk desain tanpa tokoh, asisten akan meminta bahan yang sesuai. Jika kamu sudah punya pilihan dan bahan lengkap, kirim sekaligus.
+Pilih satu nomor, gabungkan beberapa ide, atau minta alternatif. Setelah itu, ceritakan temanya. Untuk poster anime, cukup sebut nama tokoh atau kirim gambar favoritmu. Untuk desain lain, asisten akan meminta bahan yang sesuai. Jika kamu sudah punya pilihan dan bahan lengkap, kirim sekaligus.
+
+## Poster anime
+
+Asisten mencari cuplikan dan ilustrasi resmi, lalu menyusun gambar asli tanpa generator AI. Teks poster memakai bahasa Inggris dan font yang sudah ada, misalnya dari [DaFont](https://www.dafont.com/). Palet mengikuti karakter dengan kontras lembut. Kamu tetap bisa meminta bahasa atau gaya lain.
+
+Pencarian otomatis memerlukan akses ke sumber gambar. Jika akses terbatas, asisten dapat memakai gambar yang kamu kirim. [Panduan poster](references/poster-ilustrasi.md) menjelaskan cara memeriksa sumber, memilih font dan menyesuaikan warna.
 
 ## Gambar referensi otomatis
 
-Setelah gaya dan bahan siap, asisten memilih dan memeriksa gambar yang relevan, lalu melampirkannya langsung ke generator sejak versi pertama. Gambar tokohmu menjadi acuan identitas. Gambar tambahan membantu menentukan gaya visual. Kamu bisa membatasi pilihan sumber atau meminta desain tanpa referensi.
+Untuk desain yang memakai generator, asisten memilih dan memeriksa gambar yang relevan setelah gaya dan bahan siap, lalu melampirkannya langsung ke generator sejak versi pertama. Gambar tokohmu menjadi acuan identitas. Gambar tambahan membantu menentukan gaya visual. Kamu bisa membatasi pilihan sumber atau meminta desain tanpa referensi.
 
 Misalnya, saat memperbarui poster, versi lama bisa menjadi acuan tokoh, satu contoh untuk bentuk huruf, dan contoh lain untuk susunan panel. Asisten menyesuaikan ketebalan dan jarak huruf, proporsi bidang, garis dan bingkai dengan isi desain. Setiap brief bisa menghasilkan gaya berbeda.
 

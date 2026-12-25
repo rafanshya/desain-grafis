@@ -15,7 +15,15 @@ Apakah pembaca perlu mengenal satu tokoh, merasakan hubungan antartokoh, atau me
 
 **Coba terapkan**
 
-Untuk ensemble, sisakan pita ekspresi di atas dan kelompokkan tubuh di satu bidang di bawahnya. Untuk karakter tunggal, pertahankan satu kontur paling tajam dan turunkan kontras kilas balik. Gunakan karakter orisinal ketika brief bebas. Hindari aksara yang tidak dipahami hanya demi suasana.
+Untuk ensemble, sisakan pita ekspresi di atas dan kelompokkan tubuh di satu bidang di bawahnya. Untuk karakter tunggal, pertahankan satu kontur paling tajam dan turunkan kontras kilas balik.
+
+### Menyiapkan poster anime
+
+- **Identifikasi tokoh.** Bila pengguna hanya mengirim potret, bandingkan rambut, seragam, aksesori dan ciri wajah dengan profil resmi. Coba nama seri dan tokoh dalam ejaan Jepang atau Inggris. Tanyakan identitas hanya jika beberapa kandidat masih sama kuat setelah diperiksa.
+- **Telusuri asal gambar.** Periksa halaman karakter, galeri episode dan materi promosi resmi. Gunakan Pinterest sebagai acuan gaya atau petunjuk menuju sumber. Lewati unggahan ulang yang asalnya tidak jelas. Simpan tautan sumber di catatan terpisah dari poster.
+- **Pilih huruf.** Uji nama tokoh dan slogan Inggris dengan pratinjau [DaFont](https://www.dafont.com/). Cocokkan bentuk huruf dengan ekspresi tokoh dan ruang yang tersedia. Periksa berkas lisensi atau situs pembuatnya, termasuk izin komersial dan distribusi bila relevan. Jika syaratnya tidak sesuai, pilih font lain. Gunakan berkas font asli saat menata judul dan label.
+- **Selaraskan warna.** Misalnya, untuk tokoh berambut tembaga dan berseragam hijau, coba hijau redup sebagai dasar, krem untuk teks dan tembaga sebagai aksen. Untuk tokoh lain, ambil sampel baru. Pertahankan warna asli gambar. Jika judul tenggelam, tenangkan latar di belakang huruf atau beri bayangan tipis.
+- **Periksa hasil.** Lihat poster pada ukuran ponsel. Pastikan wajah terlihat jelas dan teks Inggris terbaca, terutama nama dan judul resmi. Untuk kolase, gunakan bayangan lembut untuk memisahkan lapisan atau vignette ringan untuk mengarahkan mata. Kurangi ornamen yang mengalihkan perhatian dan hilangkan nomor episode yang tidak diminta. Bedakan slogan buatan dari dialog resmi.
 
 **Uji hasilnya**
 
