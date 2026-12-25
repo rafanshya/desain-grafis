@@ -1,25 +1,44 @@
 # Desain Grafis
 
-Skill Codex berbahasa Indonesia untuk membuat poster, feed dan carousel Instagram, serta banner. Satu brief bisa digunakan untuk beberapa ukuran dengan komposisi yang disesuaikan untuk tiap media.
+Panduan berbahasa Indonesia untuk membuat poster, feed Instagram, carousel, dan banner bersama asisten AI. Pilih cara pakai sesuai fitur yang tersedia di aplikasi kamu.
 
-## Contoh penggunaan
+**[Buka instruksi siap salin](https://raw.githubusercontent.com/rafanshya/desain-grafis/main/SKILL.md)** · **[Unduh ZIP](https://github.com/rafanshya/desain-grafis/archive/refs/heads/main.zip)**
 
-> $desain-grafis Buat poster digital untuk pameran foto “Kota Selepas Hujan”. Gunakan foto terlampir, judul besar, dan warna biru gelap. Sisakan ruang untuk tanggal dan tempat yang belum dikonfirmasi.
+## Coba langsung di chat
 
-> $desain-grafis Adaptasi poster tadi menjadi feed 1080 × 1350 px dan banner 1920 × 600 px. Pertahankan judul dan warna. Ekspor masing-masing sebagai PNG.
+1. Buka instruksi di atas dan salin mulai dari judul **# Desain grafis** sampai akhir. Jika aplikasi bisa membaca lampiran, kamu juga bisa mengunggah [SKILL.md](SKILL.md).
+2. Tempel instruksi di chat, lalu tambahkan permintaan seperti contoh ini.
 
-> $desain-grafis Buat carousel 5 slide tentang cara merawat tanaman indoor. Gunakan ilustrasi botani dengan latar krem. Satu tip per slide setelah sampul.
+> Ikuti panduan Desain Grafis. Buat poster es kopi susu aren untuk feed Instagram 4:5. Judulnya “Jeda Dulu.” dan ajakannya “Yuk, ngopi!”. Tampilkan gelas berembun dengan cahaya sore, tipografi retro, warna krem dan cokelat, serta aksen jingga. Jangan tambahkan harga atau diskon.
 
-## Pemasangan
+3. Untuk mencoba format lain, lanjutkan di percakapan yang sama.
 
-Di PowerShell, jalankan perintah berikut untuk memasang skill ke lokasi default Codex jika folder tujuan belum ada.
+> Adaptasi poster tadi menjadi banner 1920 × 600 px. Pindahkan gelas ke kanan dan susun tulisan di kiri. Pertahankan warna dan teks asli.
 
-```powershell
-git clone https://github.com/rafanshya/desain-grafis.git "$HOME/.codex/skills/desain-grafis"
+Jika aplikasi menyediakan instruksi proyek, simpan panduan di sana agar bisa digunakan kembali. Di chat biasa kamu tidak perlu mengetik perintah khusus.
+
+## Hasil yang bisa kamu dapatkan
+
+| Kemampuan asisten | Hasil |
+| --- | --- |
+| Membuat gambar | Poster atau visual sesuai brief dan format yang didukung |
+| Menulis kode SVG | Desain vektor yang bisa disimpan sebagai file .svg untuk ilustrasi atau tipografi |
+| Menjawab lewat teks | Naskah, tata letak, palet warna, arahan tipografi, dan prompt untuk generator gambar |
+
+Kualitas dan format ekspor bergantung pada aplikasi. Periksa kembali ejaan, angka, logo, dan ukuran sebelum menerbitkan hasil.
+
+## Pasang di aplikasi yang mendukung Agent Skills
+
+Skill mengikuti [spesifikasi Agent Skills](https://agentskills.io/specification). Ekstrak ZIP, ubah nama folder desain-grafis-main menjadi `desain-grafis`, lalu tempatkan folder tersebut di direktori skill aplikasi. Pastikan struktur akhirnya `desain-grafis/SKILL.md`. Jika aplikasi memiliki menu impor, ikuti format impor aplikasi itu.
+
+Untuk pengguna Git, jalankan perintah ini dari direktori skill aplikasi jika folder tujuan belum ada.
+
+```sh
+git clone https://github.com/rafanshya/desain-grafis.git desain-grafis
 ```
 
-Jika memakai CODEX_HOME khusus, gunakan folder skills di dalamnya. Buka sesi Codex baru dan panggil `$desain-grafis`. Kemampuan membuat dan mengekspor gambar bergantung pada alat yang tersedia dalam sesi tersebut.
+Di Codex, kamu juga bisa memanggil `$desain-grafis` setelah pemasangan. [agents/openai.yaml](agents/openai.yaml) hanya mengatur tampilan di Codex. Seluruh instruksi desain ada di [SKILL.md](SKILL.md).
 
-## Pengembangan
+## Mengembangkan panduan
 
-Ubah [SKILL.md](SKILL.md) untuk memperbarui alur desain dan [agents/openai.yaml](agents/openai.yaml) untuk memperbarui tampilan skill di Codex. Uji dengan satu brief dalam dua rasio. Bandingkan keterbacaan judul, ketepatan teks, dan proporsi aset pada kedua hasil.
+Ubah SKILL.md lalu coba brief kopi di atas dalam kedua rasio. Periksa apakah gelas tetap proporsional, judul mudah dibaca, dan tidak ada promo tambahan. Untuk menguji mode teks, minta asisten memberikan arahan produksi saja dan periksa apakah prompt gambar memisahkan ruang visual dari teks poster.

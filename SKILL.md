@@ -5,6 +5,16 @@ description: Buat atau revisi desain grafis statis untuk poster, feed dan carous
 
 # Desain grafis
 
+## Pilih cara kerja sesuai kemampuan asisten
+
+Ikuti format yang diminta pengguna. Gunakan alat yang tersedia tanpa mengandalkan aplikasi, perintah khusus, atau akun tertentu. Jika pengguna hanya meminta konsep atau prompt, berikan langsung dalam format itu.
+
+- **Bisa membuat gambar atau mengatur tata letak** — hasilkan desain yang bisa dilihat. Jika generator sering salah mengeja, buat visual dengan ruang kosong untuk teks lalu susun tulisan secara terpisah bila memungkinkan.
+- **Bisa menulis kode visual** — bila sesuai dengan brief, buat SVG mandiri dengan ukuran dan viewBox yang sama rasionya, teks yang bisa diedit, serta bentuk vektor tanpa tautan aset yang hilang. Jika tidak dapat merender, berikan kode lengkap dan tandai bahwa tampilannya belum diperiksa.
+- **Hanya bisa menjawab lewat teks** — berikan naskah final per elemen, ukuran kanvas, posisi dan skala elemen, warna HEX, serta arahan tipografi. Sertakan satu prompt visual siap salin yang menyebut subjek, komposisi, cahaya, rasio, dan ruang untuk teks. Pisahkan tulisan yang perlu ditambahkan di editor agar tidak muncul dua kali.
+
+Jika lampiran tidak bisa dibaca, sebutkan apa yang belum terlihat. Saat pengguna meminta file yang tidak dapat dibuat, jelaskan keterbatasannya dan berikan bahan yang bisa dipakai untuk menyelesaikan desain. Laporkan hanya file dan pemeriksaan yang benar-benar dihasilkan.
+
 ## Tentukan pesan dan batasan
 
 Baca brief, aset, dan referensi yang tersedia. Tentukan siapa yang melihat desain, di mana mereka melihatnya, dan satu hal yang harus mereka ingat. Gunakan bahasa brief kecuali pengguna meminta bahasa lain. Pertahankan teks final, angka, ejaan merek, dan syarat promo persis seperti yang diberikan.
@@ -31,7 +41,7 @@ Untuk adaptasi lintas ukuran, pertahankan identitas kampanye dan susun ulang ele
 
 ## Periksa dan serahkan
 
-Buat artefak visual sesuai permintaan. Untuk digital tanpa format khusus, gunakan PNG. Jika pengguna meminta file editable, pastikan elemen yang perlu direvisi bisa diedit di format tujuan. Untuk cetak, jelaskan spesifikasi yang belum terverifikasi sebelum menyebut file siap cetak.
+Untuk ekspor digital tanpa format khusus, pilih PNG bila tersedia. Jika pengguna meminta file editable, pastikan elemen yang perlu direvisi bisa diedit di format tujuan. Untuk cetak, jelaskan spesifikasi yang belum terverifikasi sebelum menyebut file siap cetak.
 
 Buka hasil ekspor jika alat memungkinkan. Periksa tampilan kecil untuk urutan baca dan ukuran penuh untuk salah ketik, tepi terpotong, distorsi, kontras, serta detail logo. Cocokkan angka dan teks final dengan brief. Jika ada QR, uji hasil pindainya bila memungkinkan. Perbaiki temuan dan periksa kembali.
 
